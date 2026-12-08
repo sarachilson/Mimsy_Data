@@ -7,8 +7,13 @@
  "small_corpus": false,
  "bands_enabled": false,
  "text_tokens": 41482222.4085602,
- "caution": null,
- "caution_items": [],
+ "caution": "The web and subtitle text for this language mixes in English. Common English words are kept out of what the generator learns from, but some pseudowords may still look English.",
+ "caution_items": [
+  {
+   "title": "Contains English words",
+   "text": "The web and subtitle text for this language mixes in English. Common English words are kept out of what the generator learns from, but some pseudowords may still look English."
+  }
+ ],
  "script": "alphabet",
  "length_unit": "letters",
  "experimental": false,

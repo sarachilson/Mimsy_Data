@@ -7,11 +7,15 @@
  "small_corpus": true,
  "bands_enabled": false,
  "text_tokens": 14179519.53494679,
- "caution": "0.0 million words, versus hundreds of millions for the main languages. Frequency values are unreliable, so there are no frequency bands, only the all-words generators. The reference lexicon has 25,413 words, so generators, neighbourhood measures and cluster filters are rougher than for the main languages.",
+ "caution": "0.0 million words, versus hundreds of millions for the main languages. Frequency values are unreliable, so there are no frequency bands, only the all-words generators. The reference lexicon has 25,413 words, so generators, neighbourhood measures and cluster filters are rougher than for the main languages. The web and subtitle text for this language mixes in English. Common English words are kept out of what the generator learns from, but some pseudowords may still look English.",
  "caution_items": [
   {
    "title": "Small corpus",
    "text": "0.0 million words, versus hundreds of millions for the main languages. Frequency values are unreliable, so there are no frequency bands, only the all-words generators. The reference lexicon has 25,413 words, so generators, neighbourhood measures and cluster filters are rougher than for the main languages."
+  },
+  {
+   "title": "Contains English words",
+   "text": "The web and subtitle text for this language mixes in English. Common English words are kept out of what the generator learns from, but some pseudowords may still look English."
   }
  ],
  "script": "alphabet",

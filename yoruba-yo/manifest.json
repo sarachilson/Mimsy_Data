@@ -7,8 +7,12 @@
  "small_corpus": false,
  "bands_enabled": false,
  "text_tokens": 22326110,
- "caution": "Tone marks (grave, acute, macron) were removed, so tone is not represented; ẹ, ọ and ṣ are kept as letters.",
+ "caution": "The web and subtitle text for this language mixes in English. Common English words are kept out of what the generator learns from, but some pseudowords may still look English. Tone marks (grave, acute, macron) were removed, so tone is not represented; ẹ, ọ and ṣ are kept as letters.",
  "caution_items": [
+  {
+   "title": "Contains English words",
+   "text": "The web and subtitle text for this language mixes in English. Common English words are kept out of what the generator learns from, but some pseudowords may still look English."
+  },
   {
    "title": "CV note",
    "text": "Tone marks (grave, acute, macron) were removed, so tone is not represented; ẹ, ọ and ṣ are kept as letters."

@@ -7,11 +7,15 @@
  "small_corpus": true,
  "bands_enabled": false,
  "text_tokens": 9819696,
- "caution": "9.8 million words, versus hundreds of millions for the main languages. Frequency values are unreliable, so there are no frequency bands, only the all-words generators. The reference lexicon has 28,783 words, so generators, neighbourhood measures and cluster filters are rougher than for the main languages. Web text in Lingala is mostly written without the letters ɛ and ɔ and without tone marks; words spelled with them were left out.",
+ "caution": "9.8 million words, versus hundreds of millions for the main languages. Frequency values are unreliable, so there are no frequency bands, only the all-words generators. The reference lexicon has 28,783 words, so generators, neighbourhood measures and cluster filters are rougher than for the main languages. The web text for Lingala mixes in French. Common French words are kept out of what the generator learns from, but some pseudowords may still look French. Web text in Lingala is mostly written without the letters ɛ and ɔ and without tone marks; words spelled with them were left out.",
  "caution_items": [
   {
    "title": "Small corpus",
    "text": "9.8 million words, versus hundreds of millions for the main languages. Frequency values are unreliable, so there are no frequency bands, only the all-words generators. The reference lexicon has 28,783 words, so generators, neighbourhood measures and cluster filters are rougher than for the main languages."
+  },
+  {
+   "title": "Contains French words",
+   "text": "The web text for Lingala mixes in French. Common French words are kept out of what the generator learns from, but some pseudowords may still look French."
   },
   {
    "title": "CV note",

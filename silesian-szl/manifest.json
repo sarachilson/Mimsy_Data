@@ -7,11 +7,15 @@
  "small_corpus": true,
  "bands_enabled": false,
  "text_tokens": 8310273,
- "caution": "8.3 million words, versus hundreds of millions for the main languages. Frequency values are unreliable, so there are no frequency bands, only the all-words generators. The reference lexicon has 80,915 words, so generators, neighbourhood measures and cluster filters are rougher than for the main languages.",
+ "caution": "8.3 million words, versus hundreds of millions for the main languages. Frequency values are unreliable, so there are no frequency bands, only the all-words generators. The reference lexicon has 80,915 words, so generators, neighbourhood measures and cluster filters are rougher than for the main languages. The Silesian web text contains many first names and Polish words, so some pseudowords may look like names or like Polish.",
  "caution_items": [
   {
    "title": "Small corpus",
    "text": "8.3 million words, versus hundreds of millions for the main languages. Frequency values are unreliable, so there are no frequency bands, only the all-words generators. The reference lexicon has 80,915 words, so generators, neighbourhood measures and cluster filters are rougher than for the main languages."
+  },
+  {
+   "title": "Names and Polish words",
+   "text": "The Silesian web text contains many first names and Polish words, so some pseudowords may look like names or like Polish."
   }
  ],
  "script": "alphabet",
